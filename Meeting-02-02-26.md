@@ -17,4 +17,5 @@
 ❑ Review state of tasks from past meetings
 
 Initial Meeting xD
-❑ Short description of decisions taken
+
+❑ Minutes: 60 min
