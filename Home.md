@@ -6,11 +6,11 @@ Please refer to the [README](https://github.com/Arquisoft/yovi_en1b/blob/master/
 
 Contributor | Git Account | Contact Email
 -- | -- | --
-Tobias Navrat | <a href="https://github.com/Th0be"> | UO38640@uniovi.es
-TODO | <a href="https://github.com/AdrianSanMen"> | TODO
-TODO | <a href="https://github.com/bilalyazicioglu"> | TODO
-TODO | <a href="https://github.com/nacho50900"> | TODO
-TODO | <a href="https://github.com/UO300896"> | TODO
+Tobias Navrat | <a href="https://github.com/Th0be">@Th0be</a> | UO38640@uniovi.es
+TODO | <a href="https://github.com/AdrianSanMen">@AdrianSanMen</a> | TODO
+TODO | <a href="https://github.com/bilalyazicioglu">@bilalyazicioglu</a> | TODO
+TODO | <a href="https://github.com/nacho50900">@nacho50900</a> | TODO
+TODO | <a href="https://github.com/UO300896">@UO300896</a> | TODO
 
 # Minutes
 1. [02/02/2026 - Minute 1](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-02-02-2026)
