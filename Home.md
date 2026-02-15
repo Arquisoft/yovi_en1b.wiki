@@ -9,7 +9,7 @@ Contributor | Git Account | Contact Email
 Tobias Navrat | <a href="https://github.com/Th0be">@Th0be</a> | UO38640@uniovi.es
 TODO | <a href="https://github.com/AdrianSanMen">@AdrianSanMen</a> | TODO
 TODO | <a href="https://github.com/bilalyazicioglu">@bilalyazicioglu</a> | TODO
-Ignacio Hoyos Diego| <a href="https://github.com/nacho50900">@nacho50900</a> | uo300737@uniovi.es
+Ignacio Hoyos Diego| <a href="https://github.com/nacho50900">@nacho50900</a> | UO300737@uniovi.es
 Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</a> | UO300896@uniovi.es
 
 # Minutes
