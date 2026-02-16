@@ -15,3 +15,4 @@ Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</
 # Minutes
 1. [02/02/2026 - Minute 1](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-02-02-2026)
 2. [09/02/2026 - Minute 2](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-09-02-2026)
+3. [16/02/2026 - Minute 3](https://github.com/Arquisoft/yovi_en1b/wiki/16/02/2026 - Minute 3)
