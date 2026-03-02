@@ -13,7 +13,7 @@ Ignacio Hoyos Diego| <a href="https://github.com/nacho50900">@nacho50900</a> | U
 Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</a> | UO300896@uniovi.es
 
 # Minutes
-1. [02/02/2026 - Minute 1](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-02-02-2026)
-2. [09/02/2026 - Minute 2](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-09-02-2026)
-3. [16/02/2026 - Minute 3](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-16-02-2026)
-4. [23/02/2026 - Minute 4](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-23-02-2026)
+1. [02/02/2026 - Minute 1](https://github.com/Arquisoft/yovi_en1b/wiki/Minute‐1-02-02-2026)
+2. [09/02/2026 - Minute 2](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-2-09-02-2026)
+3. [16/02/2026 - Minute 3](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-3-16-02-2026)
+4. [23/02/2026 - Minute 4](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-4-23-02-2026)
