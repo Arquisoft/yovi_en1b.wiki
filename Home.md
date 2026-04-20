@@ -23,5 +23,5 @@ Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</
 8. [16/03/2026 - Minute 8](https://github.com/Arquisoft/yovi_en1b/wiki/Minute‐8-16-03-2026)
 9. [23/03/2026 - Minute 9](https://github.com/Arquisoft/yovi_en1b/wiki/Minute%E2%80%909-23-03-2026)
 10. [06/04/2026 - Minute 10](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-06-04-2026)
-11. [13/04/2026 - Minute 11](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-12-13-04-2026)
-12. [20/04/2026 - Minute 12](https://github.com/Arquisoft/yovi_en1b/wiki/Minute-12-20-04-2026)
+11. [13/04/2026 - Minute 11](https://github.com/Arquisoft/yovi_en1b/wiki/Minute%E2%80%9011-13-04-2026)
+12. [20/04/2026 - Minute 12](https://github.com/Arquisoft/yovi_en1b/wiki/Minute%E2%80%9012-20-04-2026)
