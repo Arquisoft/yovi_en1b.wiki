@@ -10,6 +10,7 @@ Participants
  [Ignacio Hoyos Diego](https://github.com/nacho50900)
 
  [Alejandro de San Claudio Mesa](https://github.com/UO300896)
+
 Taken decisions
 We have made this meeting as one of the last ones to explain each other how our parts work, explain some parts of the code so we all know
 slightly the implemented features and organize before final delivery.
