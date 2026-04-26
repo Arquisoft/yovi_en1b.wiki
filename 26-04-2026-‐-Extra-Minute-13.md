@@ -12,11 +12,13 @@ Participants
  [Alejandro de San Claudio Mesa](https://github.com/UO300896)
 
 Taken decisions
+
 We have made this meeting as one of the last ones to explain each other how our parts work, explain some parts of the code so we all know
 slightly the implemented features and organize before final delivery.
 We have appointed final meeting right before presentation on 29/04 evening to ensure everything is finished by that time (mainly documentation refactoring and presentation. Code itself should not be changed anymore).
 
 Priorities
+
 - Update documentation ( Wiki / README ) to ensure it is up-to-date.
 - Complete and prepare the presentation so we all have clear what to say and show on final day.
 - As optional we could add some Usability Testing if we have time
