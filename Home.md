@@ -1,6 +1,6 @@
 # Welcome to the yovi_en1b wiki!
 
-Please refer to the [README](https://github.com/Arquisoft/yovi_en1b/blob/master/README.md) for further information! Assigment for this project is available [here](https://docs.google.com/document/d/1VKKkNxAdRo5Eo8VpZHr3fQ3owIvBvZ_6fKDch0N8m3U/edit?tab=t.0#heading=h.knuq2aw7zapd). Deployed version is available [here](yovi.alejandrosanclaudio.com).
+Please refer to the [README](https://github.com/Arquisoft/yovi_en1b/blob/master/README.md) for further information! Assigment for this project is available [here](https://docs.google.com/document/d/1VKKkNxAdRo5Eo8VpZHr3fQ3owIvBvZ_6fKDch0N8m3U/edit?tab=t.0#heading=h.knuq2aw7zapd). Deployed version is available [here](https://yovi.alejandrosanclaudio.com).
 
 # Contributors
 
