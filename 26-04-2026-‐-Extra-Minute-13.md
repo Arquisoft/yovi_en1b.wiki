@@ -2,6 +2,7 @@
 26/04/2026, 17:25-20:00, written by [Alejandro de San Claudio Mesa](https://github.com/UO300896)
 
 Participants
+
  [Ahmet Bilal Yazıcıoğlu](https://github.com/bilalyazicioglu)
 
  [Tobias Navrat](https://github.com/Th0be)
