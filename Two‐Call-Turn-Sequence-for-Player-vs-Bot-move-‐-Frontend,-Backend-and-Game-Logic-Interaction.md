@@ -11,6 +11,8 @@ We split a bot turn into two sequential HTTP calls, both initiated by the fronte
 
 The `users` service is the sole orchestrator. The frontend never calls `gamey` directly. Win detection happens after both calls via `autoFinishIfWinner`.
 
+For more information: The sequence diagram 6.2 of the documentation ilustrate this idea: https://arquisoft.github.io/yovi_en1b/
+
 ## Alternatives Considered
 
 - **Single endpoint for the full turn** — rejected because it conflates two operations and prevents the frontend from animating the player's move before the bot responds.
