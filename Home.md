@@ -13,6 +13,7 @@ Ignacio Hoyos Diego| <a href="https://github.com/nacho50900">@nacho50900</a> | U
 Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</a> | UO300896@uniovi.es
 
 # Architectural Decisions
+[Architectural decisions](https://github.com/Arquisoft/yovi_en1b/wiki/Architectural-decisions)
 
 # Tests
 
