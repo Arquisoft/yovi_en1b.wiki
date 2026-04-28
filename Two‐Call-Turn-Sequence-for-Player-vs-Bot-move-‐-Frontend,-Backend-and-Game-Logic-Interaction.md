@@ -10,7 +10,7 @@ When playing against a bot, a full turn involves two things: saving the player's
 
 We split a bot turn into two sequential HTTP calls initiated by the frontend:
 
-1. `POST /games/:id/move` -> the frontend sends the player's coordinates. The `users` service calls `gamey /compute` to get the updated board state (as the backend have the previous yen state of the game and the new coordinate selected, the logic of computing the new yen state should be in the game y logic) and check for a winner, then persists the move to MongoDB.
+1. `POST /games/:id/move` -> the frontend sends the player's coordinates. The `users` service calls `gamey /compute` to get the updated board state (as the backend have the previous yen state of the game and the new coordinate selected, the logic of computing the new yen state should be in the game y logic, this is in fact another arquitectural decision itself) and check for a winner, then persists the move to MongoDB.
 2. `GET /games/:id/play` -> the frontend requests the bot response. The `users` service reads the saved `yen_state`, calls `gamey /play` with the chosen strategy, and saves the bot move automatically.
 
 The `users` service is the sole orchestrator between the frontend and `gamey`. The frontend never calls `gamey` directly.
