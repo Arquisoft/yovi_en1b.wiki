@@ -16,6 +16,7 @@ Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</
 [Architectural decisions](https://github.com/Arquisoft/yovi_en1b/wiki/Architectural-decisions)
 
 # Tests
+[Tests](https://github.com/Arquisoft/yovi_en1b/wiki/Tests)
 
 # Minutes
 1. [02/02/2026 - Minute 1](https://github.com/Arquisoft/yovi_en1b/wiki/Minute‐1-02-02-2026)
