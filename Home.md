@@ -13,14 +13,14 @@ Ignacio Hoyos Diego| <a href="https://github.com/nacho50900">@nacho50900</a> | U
 Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</a> | UO300896@uniovi.es
 
 # Architectural Decisions
-[ADR (Architecture Decision Records)](https://github.com/Arquisoft/yovi_en1b/wiki/ADR-(Architecture-Decision-Records))
-### TBD
 
-### [Selected Database - MongoDB](https://github.com/Arquisoft/yovi_en1b/wiki/Selected-Database-%E2%80%90-MongoDB)
+#### TBD
 
-### [Two‐Call Turn Sequence for Player vs Bot move ‐ Frontend, Backend and Game Logic Interaction](https://github.com/Arquisoft/yovi_en1b/wiki/Two%E2%80%90Call-Turn-Sequence-for-Player-vs-Bot-move-%E2%80%90-Frontend,-Backend-and-Game-Logic-Interaction)
+#### [Selected Database - MongoDB](https://github.com/Arquisoft/yovi_en1b/wiki/Selected-Database-%E2%80%90-MongoDB)
 
-### [Microsoft Azure as VM Host](https://github.com/Arquisoft/yovi_en1b/wiki/Microsoft-Azure-as-VM-Host)
+#### [Two‐Call Turn Sequence for Player vs Bot move ‐ Frontend, Backend and Game Logic Interaction](https://github.com/Arquisoft/yovi_en1b/wiki/Two%E2%80%90Call-Turn-Sequence-for-Player-vs-Bot-move-%E2%80%90-Frontend,-Backend-and-Game-Logic-Interaction)
+
+#3## [Microsoft Azure as VM Host](https://github.com/Arquisoft/yovi_en1b/wiki/Microsoft-Azure-as-VM-Host)
 
 # Tests
 [Tests](https://github.com/Arquisoft/yovi_en1b/wiki/Tests)
