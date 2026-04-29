@@ -1,6 +1,10 @@
 ## E2e Test
 
+
+
 ## Load Test
+
+
 
 ## Unitary Test
 The project has tests in three components:
@@ -16,7 +20,11 @@ bashcargo test
 ### CI
 All tests run automatically on every push via GitHub Actions and report coverage to SonarCloud.
 
+
+
 ## Usability Test
+
+
 
 ## Adaptability Test
 [Adaptability Test](https://github.com/Arquisoft/yovi_en1b/wiki/Adaptability-Test)
