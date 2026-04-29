@@ -1,6 +1,8 @@
 # Welcome to the yovi_en1b wiki!
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=YOVI&fontSize=80&fontColor=e0e0e0&fontAlignY=40&desc=Game%20Y%20%E2%80%94%20Universidad%20de%20Oviedo&descAlignY=58&descSize=18&descColor=dddddd" width="100%" alt=""/>
 
+<img src="webapp/src/assets/logo.svg" alt="YOVI logo" width="320" />
+
 Please refer to the [README](https://github.com/Arquisoft/yovi_en1b/blob/master/README.md) for further information! Assigment for this project is available [here](https://docs.google.com/document/d/1VKKkNxAdRo5Eo8VpZHr3fQ3owIvBvZ_6fKDch0N8m3U/edit?tab=t.0#heading=h.knuq2aw7zapd). Deployed version is available [here](https://yovi.alejandrosanclaudio.com).
 
 # Contributors
