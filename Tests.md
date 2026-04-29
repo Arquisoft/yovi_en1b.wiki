@@ -1,10 +1,10 @@
-## e2e Test
+## E2e Test
 
-## load Test
+## Load Test
 
-## unitary Test
+## Unitary Test
 
-## usability Test
+## Usability Test
 
 ## Adaptability Test
 [Adaptability Test](https://github.com/Arquisoft/yovi_en1b/wiki/Adaptability-Test)
