@@ -2,7 +2,7 @@
 
 <img src="https://github.com/Arquisoft/yovi_en1b/blob/master/webapp/public/favicon/web-app-manifest-512x512.png" alt="YOVI logo" width="160"/>
 
-Please refer to the [README](https://github.com/Arquisoft/yovi_en1b/blob/master/README.md) for further information and links! Assigment for this project is available [here](https://docs.google.com/document/d/1VKKkNxAdRo5Eo8VpZHr3fQ3owIvBvZ_6fKDch0N8m3U/edit?tab=t.0#heading=h.knuq2aw7zapd).
+Please refer to the [README](https://github.com/Arquisoft/yovi_en1b/blob/master/README.md) for further information and links! Assigment for this project is available [here](https://docs.google.com/document/d/1VKKkNxAdRo5Eo8VpZHr3fQ3owIvBvZ_6fKDch0N8m3U/edit?tab=t.0#heading=h.knuq2aw7zapd). The application showcase is accesible [here](https://drive.google.com/file/d/12A8FNpNQL5voWh2vOD8MhhDVOGBBdXlC/view?usp=sharing).
 
 # Contributors
 
