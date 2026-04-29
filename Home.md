@@ -29,6 +29,8 @@ Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</
 
 #### [Google Gemini as a Generative AI](https://github.com/Arquisoft/yovi_en1b/wiki/Google-Gemini-as-a-Generative-AI)
 
+#### [Explosions as a Game Variant](https://github.com/Arquisoft/yovi_en1b/wiki/Explosions-as-a-Game-Variant)
+
 # Tests
 [Tests](https://github.com/Arquisoft/yovi_en1b/wiki/Tests)
 
