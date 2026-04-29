@@ -31,6 +31,8 @@ Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</
 
 #### [Explosions as a Game Variant](https://github.com/Arquisoft/yovi_en1b/wiki/Explosions-as-a-Game-Variant)
 
+#### [Double Turn Variant Not Implemented](https://github.com/Arquisoft/yovi_en1b/wiki/Double-Turn-Variant-Not-Implemented)
+
 # Tests
 [Tests](https://github.com/Arquisoft/yovi_en1b/wiki/Tests)
 
