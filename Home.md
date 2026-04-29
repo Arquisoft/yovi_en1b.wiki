@@ -29,6 +29,8 @@ Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</
 
 #### [DefensiveBot as the Medium Difficulty](https://github.com/Arquisoft/yovi_en1b/wiki/Defensive-Bot-as-the-Medium-Difficulty)
 
+#### [Google Gemini as a Generative AI](https://github.com/Arquisoft/yovi_en1b/wiki/Google-Gemini-as-a-Generative-AI)
+
 # Tests
 [Tests](https://github.com/Arquisoft/yovi_en1b/wiki/Tests)
 
