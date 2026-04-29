@@ -212,3 +212,16 @@ We decided not to implement DoubleTurn on the frontend. The decision was not dri
 - The `gamey` engine retains full DoubleTurn support; it remains available via the bot server API and the CLI for testing or future reconsideration.
 - No frontend UI, route guard, or game-mode selector code was written for DoubleTurn, keeping the frontend simpler and the user-facing game modes unambiguous.
 - If the team revisits this decision in the future, the backend work is already done and only a frontend implementation would be needed.
+
+## Change politics of canceled games to surrendered
+### Status
+Accepted
+### Date
+20.4.2026
+### Context
+- Until now the user could end game whenever he want and that way he could avoid losing tha game, as the game was marked as canceled/draw/unfinished. That way he could influence the statistics.
+### Decision
+- We change the game cancelation politics to surrender so everytime a user cancel a game, it is marked as surrender and it count as lost in the winrate etc.
+### Consequences
+- A winrate calculation has to be recoded
+- A several names has to be unified all over the aplication
