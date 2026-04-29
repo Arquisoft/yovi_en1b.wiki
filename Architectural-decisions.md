@@ -217,11 +217,11 @@ We decided not to implement DoubleTurn on the frontend. The decision was not dri
 ### Status
 Accepted
 ### Date
-20.4.2026
+20/04/2026
 ### Context
 - Until now the user could end game whenever he want and that way he could avoid losing tha game, as the game was marked as canceled/draw/unfinished. That way he could influence the statistics.
 ### Decision
 - We change the game cancelation politics to surrender so everytime a user cancel a game, it is marked as surrender and it count as lost in the winrate etc.
 ### Consequences
-- A winrate calculation has to be recoded
-- A several names has to be unified all over the aplication
+- A winrate calculation has to be modified
+- A several names has to be unified all over the application
