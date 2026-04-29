@@ -1,8 +1,24 @@
 ## E2e Test
-
-
-
+The project uses **Playwright** combined with **Cucumber** to perform Behavior-Driven Development (BDD) end-to-end testing. These tests ensure that the entire system (frontend, backend APIs, game engine, and database) works seamlessly together from the user's perspective.
+*   **Location:** `webapp/test/e2e/`
+*   **Execution:** Run locally via `npm run test:e2e` inside the `webapp` folder.
+*   **Pipeline Integration:** In our GitHub Actions CI/CD pipeline (`build.yml` and `release-deploy.yml`), the E2E suite is automatically executed against a fully containerized environment (spinning up MongoDB, Users service, and Gamey engine via service containers) across multiple browsers (Chromium and Firefox).
+*   **Scope:** Verifies critical user journeys including registration, authentication, dynamic UI interactions, real-time board updates, and playing full matches against the AI.
 ## Load Test
+We use **Artillery** to simulate high concurrency and evaluate system stability under stress. The tests cover a fully realistic user lifecycle rather than just hitting a single endpoint.
+*   **Location:** `load-tests/scenario-flow.yml`
+*   **Phases:** The load test is designed to stress the system progressively in three phases:
+    1.  *Warm up*: 15 seconds at 2 users/sec.
+    2.  *Sustained load*: 30 seconds at 5 users/sec.
+    3.  *Peak load*: 20 seconds at 15 users/sec.
+*   **Scenario Flow:** Every single virtual user spawned by Artillery completes a full journey:
+    1. Generates mock user credentials.
+    2. Checks username availability.
+    3. Registers and logs in (fetching a JWT).
+    4. Creates a new game against a bot strategy.
+    5. Submits valid coordinates and retrieves bot responses.
+    6. Triggers a teardown (`DELETE /deleteuser`) to clean up the database footprint automatically.
+*   **Target Environments:** Configured to run both against `localhost` for development and against the live production deployment domain when triggered via GitHub Actions.
 
 
 
