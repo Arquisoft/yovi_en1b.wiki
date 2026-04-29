@@ -24,6 +24,9 @@ Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</
 #### [Microsoft Azure as VM Host](https://github.com/Arquisoft/yovi_en1b/wiki/Microsoft-Azure-as-VM-Host)
 
 #### [Trait‐Based Bot Abstraction (`YBot` Trait)](https://github.com/Arquisoft/yovi_en1b/wiki/Trait‐Based-Bot-Abstraction)
+
+#### [MCTS with UCB1 for the Hard Bot](https://github.com/Arquisoft/yovi_en1b/wiki/MCTS-with-UCB1-for-the-Hard-Bot)
+
 # Tests
 [Tests](https://github.com/Arquisoft/yovi_en1b/wiki/Tests)
 
