@@ -27,6 +27,8 @@ Alejandro de San Claudio Mesa| <a href="https://github.com/UO300896">@UO300896</
 
 #### [MCTS with UCB1 for the Hard Bot](https://github.com/Arquisoft/yovi_en1b/wiki/MCTS-with-UCB1-for-the-Hard-Bot)
 
+#### [DefensiveBot as the Medium Difficulty](https://github.com/Arquisoft/yovi_en1b/wiki/Defensive-Bot-as-the-Medium-Difficulty)
+
 # Tests
 [Tests](https://github.com/Arquisoft/yovi_en1b/wiki/Tests)
 
