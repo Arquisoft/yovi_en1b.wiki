@@ -225,3 +225,43 @@ Accepted
 ### Consequences
 - A winrate calculation has to be modified
 - A several names has to be unified all over the application
+
+## Use Caddy as Reverse Proxy and Edge Router
+### Status
+Accepted
+### Date
+20/04/2026
+### Context
+- We need a reliable way to route incoming internet traffic to the correct internal Docker containers and secure all connections with HTTPS.
+### Decision
+- We decided to use Caddy as our reverse proxy and web server. A single "Caddyfile" is used to intercept paths (e.g., "/api/users/*") and forward them to the correct internal ports within the Docker network.
+### Consequences
+- Caddy automatically provisions and renews SSL/TLS certificates via Let's Encrypt ("Zero-config HTTPS"), completely removing the need for manual certificate management (like Nginx + Certbot).
+- Only ports 80 and 443 need to be exposed to the internet, increasing security.
+
+## Implement Observability with Prometheus and Grafana
+### Status
+Accepted
+### Date
+20/04/2026
+### Context
+- Monitoring is essential to observe the system's behavior and performance at runtime. Without it, we are blind to CPU/Memory usage, API response times, or malicious network traffic. Following the teachers' advice, we need to actively collect and visualize system metrics.
+### Decision
+- We implement an observability stack using Prometheus and Grafana. A "prometheus.yml" configuration tells the Prometheus container to scrape this data every 5 seconds. Grafana is then deployed via "docker-compose.yml" to read the Prometheus database and plot the data.
+### Consequences
+- We gain real-time visibility into the system's health, allowing us to detect unusual traffic (like bots trying to find vulnerabilities in our domain) and monitor server load on load tests.
+- Deployment complexity increases slightly: the "monitoring" directory configuration files must be copied to the production server, and Grafana must be securely routed behind Caddy.
+
+## Use Artillery for Automated Load Testing
+### Status
+Accepted
+### Date
+20/04/2026
+### Context
+- We need to validate the scalability and fault tolerance of our architecture under heavy traffic. Simple endpoint pinging is not enough; we need to simulate realistic user behavior at scale.
+### Decision
+- We decided to use Artillery to perform stress tests. We designed a "scenario-flow.yml" that reproduces a complete player lifecycle (registration, login, creating a game, playing against a bot, and deleting the account). Furthermore, we integrated this into GitHub Actions so we can trigger the load test against the production domain directly from the cloud anytime.
+### Consequences
+- We can confidently measure our system's peak capacity (handling up to 15 concurrent full-lifecycle users per second).
+- By combining this with Grafana, we can observe the impact of the load test on the server in real-time.
+- The load test scenarios must be maintained and updated if the API contracts change.
