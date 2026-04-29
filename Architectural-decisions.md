@@ -1,8 +1,26 @@
 # Architectural decisions
 
-## Selected Database
+## Microsoft Azure as VM Host
+### Status
+Accepted
 ### Date
-TBD
+02/02/2026
+### Context
+The project yovi_en1b requires a stable, scalable environment to host the application and its services. We needed a cloud provider offering solid VM management, good availability, and smooth integration with our existing DevOps tooling. The main alternatives considered were:
+AWS (Amazon Web Services): Extensive feature set but a steeper learning curve for billing and permissions management.
+Google Cloud Platform (GCP): Strong container support, but less alignment with existing academic subscriptions available to the team.
+### Decision
+We chose Microsoft Azure (Azure Virtual Machines) to host our infrastructure. Azure offers seamless integration with GitHub Actions for our CI/CD pipeline, provides "Azure for Students" credits which fit the scope of this academic project, and includes a straightforward web portal for monitoring VM health and resource usage.
+### Consequences
+Positive: Streamlined deployment pipeline using Azure-specific GitHub Actions; reliable availability for the application.
+Negative: Some risk of vendor lock-in regarding Azure-specific CLI tooling; credit usage must be monitored to avoid unexpected service suspension.
+Neutral: Team members need to become familiar with Azure Resource Groups and SSH key management within the Azure portal.
+
+## Selected Database
+### Status
+Accepted
+### Date
+16/02/2026
 ### Context
 The project needed a persistence layer for the users service to store player accounts, game history and statistics. Given our Node.js/Express backend and the nature of the data, hierarchical, variable-length structures like game states and move histories, we had to choose between a relational and a document-oriented database.
 ### Decision
@@ -14,9 +32,32 @@ Only the users service connects to MongoDB, which was a deliberate architectural
 - Gamey remains a stateless, pure game engine with no database dependency.
 - The team gains practical experience with a widely adopted NoSQL technology.
 
-## Two-Call Turn Sequence for Player vs Bot Games
+## JWT Authentication for Microservices
+### Status
+Accepted
 ### Date
-TBD
+23/02/2026
+### Context
+Our microservices (users-service and gameyapi) need to verify user identity efficiently. Traditional session-based auth creates bottlenecks because every service must query a central database to validate a session, increasing latency and risk of a single point of failure.
+### Decision
+We will use JSON Web Tokens (JWT) for stateless authentication.
+- Flow: The users-service issues a signed token containing userId and username upon login.
+- Security: JWT_SECRET is managed via .env (local) and GitHub Secrets (production).
+- Validation: Consumer services verify tokens locally using the shared secret, bypassing the database entirely.
+### Consequences
+- Performance: Local verification eliminates database round-trips.
+- Scalability: Stateless design allows services to scale horizontally with ease.
+- Decoupling: gameyapi stays independent of the user database.
+But also...
+- Revocation: Tokens are valid for 2 hours; there is no native way to kill a session instantly.
+- Security: Compromise of the JWT_SECRET allows full user impersonation.
+- Overhead: Token data is sent with every request, slightly increasing payload size.
+
+## Two-Call Turn Sequence for Player vs Bot Games
+### Status
+Accepted
+### Date
+12/03/2026
 ### Context
 When playing against a bot, a full turn involves two things: saving the player's move and getting the bot's response. We needed to decide how to orchestrate this across the frontend, the `users` service, and the `gamey` Rust engine.
 ### Decision
@@ -31,23 +72,11 @@ For more information: The sequence diagram 6.3 of the documentation ilustrate th
 - A full bot turn costs two HTTP round trips instead of one.
 - The frontend is responsible for calling `/play` after `/move` when the game is still `IN_PROGRESS`.
 
-## Microsoft Azure as VM Host
-### Date
-TBD
-### Context
-The project yovi_en1b requires a stable, scalable environment to host the application and its services. We needed a cloud provider offering solid VM management, good availability, and smooth integration with our existing DevOps tooling. The main alternatives considered were:
-AWS (Amazon Web Services): Extensive feature set but a steeper learning curve for billing and permissions management.
-Google Cloud Platform (GCP): Strong container support, but less alignment with existing academic subscriptions available to the team.
-### Decision
-We chose Microsoft Azure (Azure Virtual Machines) to host our infrastructure. Azure offers seamless integration with GitHub Actions for our CI/CD pipeline, provides "Azure for Students" credits which fit the scope of this academic project, and includes a straightforward web portal for monitoring VM health and resource usage.
-### Consequences
-Positive: Streamlined deployment pipeline using Azure-specific GitHub Actions; reliable availability for the application.
-Negative: Some risk of vendor lock-in regarding Azure-specific CLI tooling; credit usage must be monitored to avoid unexpected service suspension.
-Neutral: Team members need to become familiar with Azure Resource Groups and SSH key management within the Azure portal.
-
 ## Trait‐Based Bot Abstraction
+### Status
+Accepted
 ### Date
-TBD
+16.3.2026
 ### Context
 The `gamey` engine needs to support multiple bot strategies (random, defensive, MCTS, generative AI) that can be selected at runtime — either from the CLI, from the HTTP API, or from test code. We needed a common interface that allows each strategy to be implemented independently while being stored and called through a unified mechanism.
 ### Decision
@@ -65,8 +94,10 @@ Bots are stored and shared as `Arc<dyn YBot>`, enabling cheap cloning across thr
 - `Send + Sync` requirements must be upheld by every bot implementation; blocking I/O inside `choose_move` (e.g. `GenerativeAIBot`) is safe because the caller uses `tokio::task::spawn_blocking`.
 
 ## MCTS with UCB1 for the Hard Bot
+### Status
+Accepted
 ### Date
-TBD
+23/03/2026
 ### Context
 We needed a strong bot that could play the Game of Y competitively without requiring a large precomputed opening book or a database. Minimax with alpha-beta pruning is difficult to apply to Y because the branching factor is very high and there is no incremental evaluation function with known good heuristics for this game.
 ### Decision
@@ -83,8 +114,10 @@ CPU-intensive computation is offloaded from the Tokio async runtime via `tokio::
 - `spawn_blocking` ensures the async executor is not starved during computation.
 
 ## DefensiveBot as the Medium Difficulty
+### Status
+Accepted
 ### Date
-TBD
+23/03/2026
 ### Context
 The game needed a bot between the fully random `RandomBot` and the strong MCTS-based `HardBot`. We wanted a difficulty level that feels reactive to the player's moves without requiring heavy computation, so it could respond quickly and give new players a fair challenge.
 ### Decision
@@ -111,8 +144,10 @@ If no empty neighbors exist (e.g. the opponent played into a crowded area) the b
 - The strategy name in the registry is `"medium"` (not `"defensive_bot"`), which aligns with the difficulty labels used in the frontend and the `users` service routing.
 
 ## Google Gemini as a Generative AI
+### Status
+Accepted
 ### Date
-TBD
+08/04/2026
 ### Context
 We wanted to explore whether a large language model could play Y at a reasonable level without any hand-coded game tree logic. The Gemini API was available, and integrating it as an optional fourth bot would let us test LLM-based game play as a proof of concept. The main technical constraints were: (1) `YBot::choose_move` is a synchronous trait method called from inside an async Axum handler, and (2) the API key must never be hard-coded in source or logged.
 ### Decision
@@ -144,8 +179,10 @@ If the API call fails, times out, or returns coordinates that are not a legal mo
 - The `api_url` is injectable at construction time (via `with_url_override` in tests) so unit tests can point to `http://127.0.0.1:1` and get an immediate connection-refused error without any network dependency or timeout.
 
 ## Explosions as a Game Variant
+### Status
+Accepted
 ### Date
-TBD
+13/04/2026
 ### Context
 The team wanted to add optional rule modifications to increase replayability. "Explosions" (bomb mode) was proposed as a variant where a random bomb cell appears on the board at the start; capturing it clears all occupied neighboring cells. We needed a design that kept the base `GameY` logic clean, integrated cleanly with YEN serialization, and worked with all existing bots.
 ### Decision
@@ -161,8 +198,10 @@ The `GenerativeAIBot` prompt explicitly describes explosion mechanics and annota
 - Adding a new variant requires a new enum arm, a `from_name` branch, variant-specific logic inside the game loop, and optionally an additional YEN field — the HTTP router, registry, and CLI are unchanged.
 
 ## Double Turn Variant Not Implemented
+### Status
+Accepted
 ### Date
-TBD
+13/04/2026
 ### Context
 The DoubleTurn variant was implemented in the `gamey` Rust engine and is fully functional at the backend level: the engine enforces two placements per turn and the YEN format carries the `"DoubleTurn"` variant field correctly. When the time came to expose this variant in the frontend alongside Explosions, the team evaluated whether it was worth building the UI flow for it.
 ### Decision
@@ -173,22 +212,3 @@ We decided not to implement DoubleTurn on the frontend. The decision was not dri
 - The `gamey` engine retains full DoubleTurn support; it remains available via the bot server API and the CLI for testing or future reconsideration.
 - No frontend UI, route guard, or game-mode selector code was written for DoubleTurn, keeping the frontend simpler and the user-facing game modes unambiguous.
 - If the team revisits this decision in the future, the backend work is already done and only a frontend implementation would be needed.
-
-## JWT Authentication for Microservices
-### Date
-TBD
-### Context
-Our microservices (users-service and gameyapi) need to verify user identity efficiently. Traditional session-based auth creates bottlenecks because every service must query a central database to validate a session, increasing latency and risk of a single point of failure.
-### Decision
-We will use JSON Web Tokens (JWT) for stateless authentication.
-- Flow: The users-service issues a signed token containing userId and username upon login.
-- Security: JWT_SECRET is managed via .env (local) and GitHub Secrets (production).
-- Validation: Consumer services verify tokens locally using the shared secret, bypassing the database entirely.
-### Consequences
-- Performance: Local verification eliminates database round-trips.
-- Scalability: Stateless design allows services to scale horizontally with ease.
-- Decoupling: gameyapi stays independent of the user database.
-But also...
-- Revocation: Tokens are valid for 2 hours; there is no native way to kill a session instantly.
-- Security: Compromise of the JWT_SECRET allows full user impersonation.
-- Overhead: Token data is sent with every request, slightly increasing payload size.
