@@ -83,6 +83,8 @@ CPU-intensive computation is offloaded from the Tokio async runtime via `tokio::
 - `spawn_blocking` ensures the async executor is not starved during computation.
 
 ## DefensiveBot as the Medium Difficulty
+### Date
+TBD
 ### Context
 The game needed a bot between the fully random `RandomBot` and the strong MCTS-based `HardBot`. We wanted a difficulty level that feels reactive to the player's moves without requiring heavy computation, so it could respond quickly and give new players a fair challenge.
 ### Decision
@@ -109,6 +111,8 @@ If no empty neighbors exist (e.g. the opponent played into a crowded area) the b
 - The strategy name in the registry is `"medium"` (not `"defensive_bot"`), which aligns with the difficulty labels used in the frontend and the `users` service routing.
 
 ## Google Gemini as a Generative AI
+### Date
+TBD
 ### Context
 We wanted to explore whether a large language model could play Y at a reasonable level without any hand-coded game tree logic. The Gemini API was available, and integrating it as an optional fourth bot would let us test LLM-based game play as a proof of concept. The main technical constraints were: (1) `YBot::choose_move` is a synchronous trait method called from inside an async Axum handler, and (2) the API key must never be hard-coded in source or logged.
 ### Decision
@@ -140,6 +144,8 @@ If the API call fails, times out, or returns coordinates that are not a legal mo
 - The `api_url` is injectable at construction time (via `with_url_override` in tests) so unit tests can point to `http://127.0.0.1:1` and get an immediate connection-refused error without any network dependency or timeout.
 
 ## Explosions as a Game Variant
+### Date
+TBD
 ### Context
 The team wanted to add optional rule modifications to increase replayability. "Explosions" (bomb mode) was proposed as a variant where a random bomb cell appears on the board at the start; capturing it clears all occupied neighboring cells. We needed a design that kept the base `GameY` logic clean, integrated cleanly with YEN serialization, and worked with all existing bots.
 ### Decision
@@ -155,6 +161,8 @@ The `GenerativeAIBot` prompt explicitly describes explosion mechanics and annota
 - Adding a new variant requires a new enum arm, a `from_name` branch, variant-specific logic inside the game loop, and optionally an additional YEN field — the HTTP router, registry, and CLI are unchanged.
 
 ## Double Turn Variant Not Implemented
+### Date
+TBD
 ### Context
 The DoubleTurn variant was implemented in the `gamey` Rust engine and is fully functional at the backend level: the engine enforces two placements per turn and the YEN format carries the `"DoubleTurn"` variant field correctly. When the time came to expose this variant in the frontend alongside Explosions, the team evaluated whether it was worth building the UI flow for it.
 ### Decision
@@ -167,6 +175,8 @@ We decided not to implement DoubleTurn on the frontend. The decision was not dri
 - If the team revisits this decision in the future, the backend work is already done and only a frontend implementation would be needed.
 
 ## JWT Authentication for Microservices
+### Date
+TBD
 ### Context
 Our microservices (users-service and gameyapi) need to verify user identity efficiently. Traditional session-based auth creates bottlenecks because every service must query a central database to validate a session, increasing latency and risk of a single point of failure.
 ### Decision
