@@ -37,5 +37,5 @@ Please refer to the [https://github.com/Arquisoft/yovi_en1b/wiki/Tests](https://
 12. [20/04/2026 - Minute 12](https://github.com/Arquisoft/yovi_en1b/wiki/Minute%E2%80%9012-20-04-2026)
 13. [26/04/2026 - Extra Minute 13](https://github.com/Arquisoft/yovi_en1b/wiki/Minute%E2%80%9013-26-04-2026)
 14. [27/04/2026 - Minute 14](https://github.com/Arquisoft/yovi_en1b/wiki/Minute%E2%80%9014-27-04-2026)
-15. [27/04/2026 - Extra Minute 15](https://github.com/Arquisoft/yovi_en1b/wiki/Minute%E2%80%9015-29-04-2026)
+15. [29/04/2026 - Extra Minute 15](https://github.com/Arquisoft/yovi_en1b/wiki/Minute%E2%80%9015-29-04-2026)
 
